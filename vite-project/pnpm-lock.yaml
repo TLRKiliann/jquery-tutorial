@@ -23,7 +23,7 @@ importers:
         version: 18.0.9
       '@vitejs/plugin-react':
         specifier: ^3.0.0
-        version: 3.0.0(vite@6.4.3)
+        version: 3.0.0(supports-color@5.5.0)(vite@6.4.6)
       jquery:
         specifier: ^3.6.1
         version: 3.6.1
@@ -31,8 +31,8 @@ importers:
         specifier: ^4.9.3
         version: 4.9.4
       vite:
-        specifier: ^6.4.3
-        version: 6.4.3
+        specifier: ^6.4.6
+        version: 6.4.6
 
 packages:
 
@@ -698,8 +698,8 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
-  vite@6.4.3:
-    resolution: {integrity: sha512-NTKlcQjlAK7MlQoyb6LgaqHc8sso/pVyUJYWMws3jg21uTJw/LddqIFPcPqP6PzpgbIcZyKI85sFE4HBrQDA8A==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -756,20 +756,20 @@ snapshots:
 
   '@babel/compat-data@7.20.5': {}
 
-  '@babel/core@7.20.5':
+  '@babel/core@7.20.5(supports-color@5.5.0)':
     dependencies:
       '@ampproject/remapping': 2.2.0
       '@babel/code-frame': 7.18.6
       '@babel/generator': 7.20.5
-      '@babel/helper-compilation-targets': 7.20.0(@babel/core@7.20.5)
-      '@babel/helper-module-transforms': 7.20.2
-      '@babel/helpers': 7.20.6
+      '@babel/helper-compilation-targets': 7.20.0(@babel/core@7.20.5(supports-color@5.5.0))
+      '@babel/helper-module-transforms': 7.20.2(supports-color@5.5.0)
+      '@babel/helpers': 7.20.6(supports-color@5.5.0)
       '@babel/parser': 7.20.5
       '@babel/template': 7.18.10
-      '@babel/traverse': 7.23.2
+      '@babel/traverse': 7.23.2(supports-color@5.5.0)
       '@babel/types': 7.20.5
       convert-source-map: 1.9.0
-      debug: 4.3.4
+      debug: 4.3.4(supports-color@5.5.0)
       gensync: 1.0.0-beta.2
       json5: 2.2.3
       semver: 6.3.1
@@ -789,10 +789,10 @@ snapshots:
       '@jridgewell/trace-mapping': 0.3.17
       jsesc: 2.5.2
 
-  '@babel/helper-compilation-targets@7.20.0(@babel/core@7.20.5)':
+  '@babel/helper-compilation-targets@7.20.0(@babel/core@7.20.5(supports-color@5.5.0))':
     dependencies:
       '@babel/compat-data': 7.20.5
-      '@babel/core': 7.20.5
+      '@babel/core': 7.20.5(supports-color@5.5.0)
       '@babel/helper-validator-option': 7.18.6
       browserslist: 4.21.4
       semver: 6.3.1
@@ -814,7 +814,7 @@ snapshots:
     dependencies:
       '@babel/types': 7.20.5
 
-  '@babel/helper-module-transforms@7.20.2':
+  '@babel/helper-module-transforms@7.20.2(supports-color@5.5.0)':
     dependencies:
       '@babel/helper-environment-visitor': 7.18.9
       '@babel/helper-module-imports': 7.18.6
@@ -822,7 +822,7 @@ snapshots:
       '@babel/helper-split-export-declaration': 7.18.6
       '@babel/helper-validator-identifier': 7.19.1
       '@babel/template': 7.18.10
-      '@babel/traverse': 7.23.2
+      '@babel/traverse': 7.23.2(supports-color@5.5.0)
       '@babel/types': 7.20.5
     transitivePeerDependencies:
       - supports-color
@@ -851,10 +851,10 @@ snapshots:
 
   '@babel/helper-validator-option@7.18.6': {}
 
-  '@babel/helpers@7.20.6':
+  '@babel/helpers@7.20.6(supports-color@5.5.0)':
     dependencies:
       '@babel/template': 7.18.10
-      '@babel/traverse': 7.23.2
+      '@babel/traverse': 7.23.2(supports-color@5.5.0)
       '@babel/types': 7.20.5
     transitivePeerDependencies:
       - supports-color
@@ -879,14 +879,14 @@ snapshots:
     dependencies:
       '@babel/types': 7.23.0
 
-  '@babel/plugin-transform-react-jsx-self@7.18.6(@babel/core@7.20.5)':
+  '@babel/plugin-transform-react-jsx-self@7.18.6(@babel/core@7.20.5(supports-color@5.5.0))':
     dependencies:
-      '@babel/core': 7.20.5
+      '@babel/core': 7.20.5(supports-color@5.5.0)
       '@babel/helper-plugin-utils': 7.20.2
 
-  '@babel/plugin-transform-react-jsx-source@7.19.6(@babel/core@7.20.5)':
+  '@babel/plugin-transform-react-jsx-source@7.19.6(@babel/core@7.20.5(supports-color@5.5.0))':
     dependencies:
-      '@babel/core': 7.20.5
+      '@babel/core': 7.20.5(supports-color@5.5.0)
       '@babel/helper-plugin-utils': 7.20.2
 
   '@babel/template@7.18.10':
@@ -901,7 +901,7 @@ snapshots:
       '@babel/parser': 7.23.0
       '@babel/types': 7.23.0
 
-  '@babel/traverse@7.23.2':
+  '@babel/traverse@7.23.2(supports-color@5.5.0)':
     dependencies:
       '@babel/code-frame': 7.22.13
       '@babel/generator': 7.23.0
@@ -911,7 +911,7 @@ snapshots:
       '@babel/helper-split-export-declaration': 7.22.6
       '@babel/parser': 7.23.0
       '@babel/types': 7.23.0
-      debug: 4.3.4
+      debug: 4.3.4(supports-color@5.5.0)
       globals: 11.12.0
     transitivePeerDependencies:
       - supports-color
@@ -1119,14 +1119,14 @@ snapshots:
 
   '@types/scheduler@0.16.2': {}
 
-  '@vitejs/plugin-react@3.0.0(vite@6.4.3)':
+  '@vitejs/plugin-react@3.0.0(supports-color@5.5.0)(vite@6.4.6)':
     dependencies:
-      '@babel/core': 7.20.5
-      '@babel/plugin-transform-react-jsx-self': 7.18.6(@babel/core@7.20.5)
-      '@babel/plugin-transform-react-jsx-source': 7.19.6(@babel/core@7.20.5)
+      '@babel/core': 7.20.5(supports-color@5.5.0)
+      '@babel/plugin-transform-react-jsx-self': 7.18.6(@babel/core@7.20.5(supports-color@5.5.0))
+      '@babel/plugin-transform-react-jsx-source': 7.19.6(@babel/core@7.20.5(supports-color@5.5.0))
       magic-string: 0.27.0
       react-refresh: 0.14.0
-      vite: 6.4.3
+      vite: 6.4.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1159,9 +1159,11 @@ snapshots:
 
   csstype@3.1.1: {}
 
-  debug@4.3.4:
+  debug@4.3.4(supports-color@5.5.0):
     dependencies:
       ms: 2.1.2
+    optionalDependencies:
+      supports-color: 5.5.0
 
   electron-to-chromium@1.4.284: {}
 
@@ -1313,7 +1315,7 @@ snapshots:
       escalade: 3.1.1
       picocolors: 1.1.1
 
-  vite@6.4.3:
+  vite@6.4.6:
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.4)
